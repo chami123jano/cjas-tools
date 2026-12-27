@@ -74,6 +74,8 @@ function block(file, html) {
     '<meta name="twitter:card" content="summary_large_image">'
   ];
   if (file === 'index.html') {
+    /* Proves to Google Search Console who owns the site. Must stay here. */
+    lines.push('<meta name="google-site-verification" content="V3ejHN6KMA4xKJEW1cCW0swKA7Jfs7NSvTM_WV3E5ZU">');
     const n = registry().TOOLS.length;
     lines.push('<script type="application/ld+json">' + JSON.stringify({
       '@context': 'https://schema.org',
